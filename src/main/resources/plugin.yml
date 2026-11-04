@@ -1,0 +1,7 @@
+name: EasyDeathCount
+version: '${project.version}'
+main: de.ivcx.deathcount.DeathCounter
+api-version: '26.3'
+author: Ivcx
+description: Zeigt Tode in der Tablist an
+prefix: EasyDeathCount
