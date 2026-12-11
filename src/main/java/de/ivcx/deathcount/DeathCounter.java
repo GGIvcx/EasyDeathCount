@@ -7,7 +7,6 @@ import org.bukkit.Statistic;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
-import org.bukkit.event.entity.PlayerDeathEvent;
 import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.scoreboard.Criteria;
@@ -25,23 +24,23 @@ public class DeathCounter extends JavaPlugin implements Listener {
     public void onEnable() {
         getServer().getPluginManager().registerEvents(this, this);
         
-        // Scoreboard erstellen oder abrufen
+        // Create or get the scoreboard
         scoreboard = Bukkit.getScoreboardManager().getMainScoreboard();
-        
-        // Objective für Tode erstellen
+
+        // Create the objective for deaths
         objective = scoreboard.getObjective("deaths");
         if (objective == null) {
-            objective = scoreboard.registerNewObjective("deaths", Criteria.DEATH_COUNT, Component.text("Tode", NamedTextColor.GOLD));
+            objective = scoreboard.registerNewObjective("deaths", Criteria.DEATH_COUNT, Component.text("Deaths", NamedTextColor.GOLD));
         }
         objective.setDisplaySlot(DisplaySlot.PLAYER_LIST);
-        
-        // Für alle Online-Spieler setzen
+
+        // Set for all online players
         for (Player player : Bukkit.getOnlinePlayers()) {
             show(player);
         }
     }
 
-    // Criteria DEATH_COUNT erzeugt erst beim ersten Tod einen Score; ohne Score zeigt die Tablist nichts an.
+    // Criteria DEATH_COUNT only creates a score at the first death; without a score the tab list shows nothing.
     private void show(Player player) {
         player.setScoreboard(scoreboard);
         Score score = objective.getScore(player.getName());
@@ -54,11 +53,4 @@ public class DeathCounter extends JavaPlugin implements Listener {
     public void onPlayerJoin(PlayerJoinEvent event) {
         show(event.getPlayer());
     }
-    
-//    @EventHandler
-//    public void onPlayerDeath(PlayerDeathEvent event) {
-//        Player player = event.getEntity();
-//        int deaths = objective.getScore(player.getName()).getScore();
-//        objective.getScore(player.getName()).setScore(deaths + 1);
-//    }
 }

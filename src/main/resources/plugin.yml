@@ -3,5 +3,5 @@ version: '${project.version}'
 main: de.ivcx.deathcount.DeathCounter
 api-version: '26.3'
 author: Ivcx
-description: Zeigt Tode in der Tablist an
+description: Shows each player's deaths in the tab list
 prefix: EasyDeathCount

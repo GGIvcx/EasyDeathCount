@@ -22,7 +22,7 @@ Keine.
 
 ## Konfiguration
 
-Keine. Das Plugin hat keine `config.yml`. Das Objective `deaths` wird im Haupt-Scoreboard des Servers angelegt (Anzeigename "Tode" in Gold). Existiert dort bereits ein Objective `deaths`, wird es unverändert weiterverwendet.
+Keine. Das Plugin hat keine `config.yml`. Das Objective `deaths` wird im Haupt-Scoreboard des Servers angelegt (Anzeigename "Deaths" in Gold). Existiert dort bereits ein Objective `deaths`, wird es unverändert weiterverwendet.
 
 ## Installation
 
