@@ -1,46 +1,46 @@
 # EasyDeathCount
 
-> Todeszähler in der Tablist.
+> Death counter in the tablist.
 
 ![Paper](https://img.shields.io/badge/Paper-26.3-blue) ![Java](https://img.shields.io/badge/Java-25-orange)
 
-Zeigt die Anzahl der Tode jedes Spielers in der Tablist an.
+Shows the number of deaths of each player in the tablist.
 
 ## Features
 
-- Todeszähler neben jedem Spielernamen in der Tablist
-- Nutzt das Scoreboard-Objective `deaths` (Kriterium `DEATH_COUNT`), das automatisch mitzählt
-- Bestehende Tode werden beim Beitritt aus der Spielerstatistik übernommen
+- Death counter next to each player name in the tablist
+- Uses the scoreboard objective `deaths` (criterion `DEATH_COUNT`), which counts automatically
+- Existing deaths are taken over from the player statistics when a player joins
 
-## Befehle
+## Commands
 
-Keine.
+None.
 
-## Berechtigungen
+## Permissions
 
-Keine.
+None.
 
-## Konfiguration
+## Configuration
 
-Keine. Das Plugin hat keine `config.yml`. Das Objective `deaths` wird im Haupt-Scoreboard des Servers angelegt (Anzeigename "Deaths" in Gold). Existiert dort bereits ein Objective `deaths`, wird es unverändert weiterverwendet.
+None. The plugin has no `config.yml`. The objective `deaths` is created on the server's main scoreboard (display name "Deaths" in gold). If an objective `deaths` already exists there, it is kept and used unchanged.
 
 ## Installation
 
-1. `EasyDeathCount-1.0.jar` in den Ordner `plugins/` legen.
-2. Server neu starten.
+1. Put `EasyDeathCount-1.0.jar` into the `plugins/` folder.
+2. Restart the server.
 
-Keine weiteren Plugins nötig.
+No other plugins required.
 
 ## Build
 
-Voraussetzung: JDK 25 und Maven.
+Requirements: JDK 25 and Maven.
 
 ```bash
 JAVA_HOME=<JDK 25> mvn clean package
 ```
 
-Das Ergebnis liegt in `target/EasyDeathCount-1.0.jar`.
+The result is in `target/EasyDeathCount-1.0.jar`.
 
 ---
 
-Teil von **EasySystems** (Ivcx). Weitere Plugins: EasyBans, EasyHelp, EasyLogs, EasyMaintenance, EasyStats, EasyTeams, EasyTweaks, EasyVanish.
+Part of **EasySystems** (Ivcx). Other plugins: EasyBans, EasyHelp, EasyLogs, EasyMaintenance, EasyStats, EasyTeams, EasyTweaks, EasyVanish.
